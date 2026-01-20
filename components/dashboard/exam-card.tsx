@@ -13,7 +13,7 @@ import {
   Chip,
 } from "@mui/material";
 import Link from "next/link";
-import { AssignedExam } from "../../models/exam-models";
+import { AssignedExam } from "../../interfaces/exam-models";
 import classes from "./exam-card.module.scss";
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 import TimelapseIcon from "@mui/icons-material/Timelapse";

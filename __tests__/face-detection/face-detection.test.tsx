@@ -2,11 +2,11 @@ import {
   LOOKING_LEFT_RESULT,
   LOOKING_RIGHT_RESULT,
   NO_CHEATING_RESULT,
-} from "../../helpers/face-detection/face-detection-constants";
+} from "../../utils/face-detection/face-detection-constants";
 import {
   detectCheating,
   extractFaceCoordinates,
-} from "../../helpers/face-detection/face-detection-helper";
+} from "../../utils/face-detection/face-detection-helper";
 
 describe("Face Detection...", () => {
   it("should return [false, false] when looking at screen", async () => {
@@ -42,4 +42,4 @@ describe("Face Detection...", () => {
   });
 });
 
-export {};
+export { };

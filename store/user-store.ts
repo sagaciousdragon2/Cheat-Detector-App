@@ -1,6 +1,6 @@
 import { createSlice, PayloadAction } from "@reduxjs/toolkit";
 import { stat } from "fs";
-import { User } from "../models/user-models";
+import { User } from "../interfaces/user-models";
 
 export interface UserState {
   user: User;

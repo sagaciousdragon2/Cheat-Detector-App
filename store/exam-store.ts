@@ -1,5 +1,5 @@
 import { createSlice, PayloadAction } from "@reduxjs/toolkit";
-import { AssignedExam, Exam } from "../models/exam-models";
+import { AssignedExam, Exam } from "../interfaces/exam-models";
 
 export interface ExamStore {
   activeExam: {

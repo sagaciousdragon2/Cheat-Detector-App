@@ -2,7 +2,7 @@ import { AppBar, Button, IconButton, Toolbar, Typography } from "@mui/material";
 import ExamTimer from "./exam-timer";
 
 import { useAppSelector } from "../../hooks";
-import { submitExam } from "../../helpers/api/user-api";
+import { submitExam } from "../../utils/api/user-api";
 import { useRouter } from "next/router";
 import { useState } from "react";
 import { toast } from "react-toastify";

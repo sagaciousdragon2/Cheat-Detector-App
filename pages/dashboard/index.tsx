@@ -5,9 +5,9 @@ import { useEffect, useRef } from "react";
 import LoadingBar, { LoadingBarRef } from "react-top-loading-bar";
 import Dashboard from "../../components/dashboard/dashboard";
 import NavBarDashboard from "../../components/dashboard/navbar-dashboard";
-import { getAssignedExams } from "../../helpers/api/exam-api";
+import { getAssignedExams } from "../../utils/api/exam-api";
 import { useAppDispatch } from "../../hooks";
-import { AssignedExam } from "../../models/exam-models";
+import { AssignedExam } from "../../interfaces/exam-models";
 import { examActions } from "../../store/exam-store";
 
 interface DashboardPageProps {

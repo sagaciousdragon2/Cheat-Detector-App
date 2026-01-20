@@ -8,9 +8,9 @@ import ExamCamera from "../../components/exam/exam-camera";
 import QuestionTracker from "../../components/exam/question-tracker";
 import QuestionWidget from "../../components/exam/question-widget";
 import ExamResults from "../../components/exam/exam-results";
-import { getExam } from "../../helpers/api/exam-api";
+import { getExam } from "../../utils/api/exam-api";
 import { useAppDispatch, useAppSelector } from "../../hooks";
-import { Exam } from "../../models/exam-models";
+import { Exam } from "../../interfaces/exam-models";
 import { examActions } from "../../store/exam-store";
 import { toast } from "react-toastify";
 import {
@@ -18,7 +18,7 @@ import {
   getBrowserVisibilityProp,
   getVisibilityEventNames,
   usePageVisibility,
-} from "../../helpers/app/visibility-event";
+} from "../../utils/app/visibility-event";
 import WarningModal from "../../components/exam/exam-modals";
 import { useRouter } from "next/router";
 import Head from "next/head";

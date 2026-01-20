@@ -11,10 +11,10 @@ import {
   extractFaceCoordinates,
   getCheatingStatus,
   printLandmarks,
-} from "../../helpers/face-detection/face-detection-helper";
+} from "../../utils/face-detection/face-detection-helper";
 import classes from "./exam-camera.module.scss";
 
-interface ExamCameraProps {}
+interface ExamCameraProps { }
 
 const ExamCamera: React.FC<ExamCameraProps> = () => {
   const [img_, setImg_] = useState<string>();

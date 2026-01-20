@@ -1,7 +1,7 @@
 import NextAuth, { NextAuthOptions } from "next-auth";
 import CredentialsProvider from "next-auth/providers/credentials";
-import { getUser } from "../../../helpers/api/user-api";
-import { User } from "../../../models/user-models";
+import { getUser } from "../../../utils/api/user-api";
+import { User } from "../../../interfaces/user-models";
 
 export const authOptions: NextAuthOptions = {
   session: {
